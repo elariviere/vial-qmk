@@ -116,3 +116,16 @@ user_song_list.h
 compile_commands.json
 .clangd/
 .cache/
+
+# --- Nix & Environment Artifacts ---
+# Local direnv cache and environment files
+.direnv/
+.envrc
+
+# Indirect Garbage Collection roots created by nix-shell or nix-build
+/shell-root
+/result
+/result-*
+
+# Custom local Nix configuration overrides
+local.nix
