@@ -23,6 +23,7 @@ bool oled_task_kb(void) {
         return false;
     }
 
+#    ifdef USE_DEFAULT_FRUITBAR_OLED_TASK
     // Layer Status
     oled_write_P(PSTR("Layer:"), false);
     oled_write_ln(get_u8_str(get_highest_layer(layer_state), ' '), false);
@@ -32,6 +33,7 @@ bool oled_task_kb(void) {
     oled_write_P(led_state.num_lock ? PSTR("NUM ") : PSTR("    "), false);
     oled_write_P(led_state.caps_lock ? PSTR("CAP ") : PSTR("    "), false);
     oled_write_P(led_state.scroll_lock ? PSTR("SCR ") : PSTR("    "), false);
+#    endif
 
     return true;
 }

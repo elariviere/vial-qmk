@@ -1,0 +1,12 @@
+{
+    "development_board": "elite_c",
+    "features": {
+        "bootmagic": true,
+        "encoder": false,
+        "extrakey": true,
+        "mousekey": false,
+        "nkro": true,
+        "oled": true,
+        "rgblight": false
+    }
+}
